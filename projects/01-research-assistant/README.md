@@ -1,12 +1,16 @@
 # AI Business Research Agent
 
-## Project Overview
+## Overview
 
-A programmatic AI research assistant developed as part of the AI Command Centre project.
+The first programmatic AI research agent developed under the AI Command Centre project.
 
 ## Version
 
 v0.1
+
+## Objective
+
+Generate structured AI business opportunities across different domains using a reusable Python function and an external AI model.
 
 ## Technology Stack
 
@@ -18,28 +22,53 @@ v0.1
 
 ## Features
 
-- Programmatic AI API integration
-- Secure API key retrieval
-- Token usage monitoring
+- Secure API authentication using Colab Secrets
+- Programmatic AI model invocation
+- Token consumption monitoring
 - Structured JSON responses
 - Pydantic schema validation
-- Reusable research function
+- Multi-domain research
+- Consolidated report validation
 
 ## Execution Instructions
 
-1. Open the notebook in Google Colab.
+1. Open 01_ai_research_agent.ipynb in Google Colab.
 2. Configure GEMINI_API_KEY in Colab Secrets.
-3. Verify model availability and free-tier eligibility.
-4. Execute the code cells sequentially.
-5. Review the generated research report.
+3. Confirm model availability and free-tier eligibility.
+4. Install compatible dependencies.
+5. Execute the notebook cells sequentially.
+6. Review and validate the generated reports.
 
-## Limitations
+## Validation Results
 
-- No live web research.
-- No autonomous execution.
-- No direct integration with the central GPT assistant.
-- Generated business estimates require independent verification.
+| Domain | Opportunities | Structural Validation |
+|---|---:|---|
+| Kubernetes | 3 | Passed |
+| Indian stock market | 3 | Passed |
+| Business automation | 3 | Passed |
+| Total | 9 | Passed |
 
 ## Security
 
-API keys must never be committed to this repository.
+- API credentials are not stored in source code.
+- Credentials are retrieved from Colab Secrets.
+- No production infrastructure access is required.
+- No financial transactions are performed.
+
+## Current Limitations
+
+- No live web research.
+- No autonomous execution.
+- No direct GPT integration.
+- No external tool calling.
+- No live stock-market data.
+- Generated claims and business estimates require independent verification.
+
+## Future Enhancements
+
+- Provider-independent model interface
+- Function calling
+- Live research capabilities
+- Automated testing
+- Multi-agent orchestration
+- Central AI Command Centre integration
