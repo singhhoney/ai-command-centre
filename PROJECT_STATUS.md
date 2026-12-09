@@ -97,7 +97,68 @@ This file is the authoritative project progress record. Cross-conversation synch
 
 ## Next Session
 
-Session 3 — Tool Calling and Function Calling.
+## Session 3 — Tool Calling and Function Calling
+
+Status: Practical implementation completed; final acceptance pending.
+
+### Implemented Capabilities
+
+- Five local Python tools
+- Function declaration and registration
+- AI-generated function requests
+- Secure tool execution
+- Pydantic argument validation
+- Bounded agent execution controller
+- Conversation history management
+- Sequential multi-tool reasoning
+- In-memory audit logging
+- Manual model failover
+
+### Validation Results
+
+- Local unit tests: 12/12
+- Security tests: 5/5
+- Controller boundary tests: 3/3
+- Integration scenarios: 5/5
+- Integration API requests: 11
+- Integration tool executions: 6
+- Reported integration tokens: 8097
+- Audit log entries: 12
+- Verified sequential ROI: 256.74%
+
+### Validated Model
+
+gemini-3.5-flash-lite
+
+### Resolved Incidents
+
+- S03-API-001: HTTP 503 service unavailability resolved through manual model failover.
+- S03-TEST-001: Incorrect ROI assertion corrected without additional API requests.
+
+### New Project Component
+
+AI Tool-Enabled Agent v0.1
+
+Implementation type: On-demand, bounded, single-agent workflow with local tools.
+
+### Deliverables
+
+- projects/02-tool-calling-agent/README.md
+- projects/02-tool-calling-agent/02_ai_tool_calling_agent.ipynb
+- projects/02-tool-calling-agent/requirements.txt
+- docs/experiments/003-tool-calling-validation.md
+- docs/learning-notes/003-tool-calling-fundamentals.md
+
+### Current Limitations
+
+No live infrastructure access, autonomous multi-agent delegation, persistent memory, persistent audit storage or financial execution.
+
+### Pending Tasks
+
+- Final security acceptance
+- Repository documentation verification
+- Session 3 final review
+- Session 4 preparation after approval
 
 ## Next Deliverable
 
