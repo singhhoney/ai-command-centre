@@ -162,6 +162,28 @@ No live infrastructure access, autonomous multi-agent delegation, persistent mem
 
 ## Next Deliverable
 
+## Session 4 — AI Agent Memory
+
+Status: Completed after final acceptance
+
+### Delivered
+- Persistent SQLite memory
+- Conversation and structured fact storage
+- Context Builder
+- Stateful AI Controller
+- Memory-enabled Tool Agent
+- JSON backup and restoration
+
+### Architecture Decisions
+- SQLite for initial local memory
+- JSON for portable backups
+- Reuse existing controlled tools
+- Breadth-first learning approach
+- Production hardening deferred
+
+### Next Session
+Session 5 — Retrieval-Augmented Generation (RAG)
+
 AI Tool-Enabled Agent v0.1.
 
 ## Validation Note
